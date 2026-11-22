@@ -1,0 +1,17 @@
+Se requiere diseñar un algoritmo que, a partir de los datos de un estudiante universitario (nota
+media, renta familiar, distancia del domicilio al campus, grado de discapacidad y número de
+hermanos), determine la tipología de beca más adecuada:
+• Si el estudiante tiene una nota media mayor o igual a 8,5 y una renta familiar menor a
+30.000 €, se le otorgará la "Beca de Excelencia" (exención total de tasas más dotación
+de 1.000 €).
+• Si el estudiante tiene una nota media entre 6,5 y 8,4, la renta familiar es inferior a 20.000
+€ y la distancia al campus supera los 50 km, se le ofrecerá la "Beca de Residencia"
+(exención total más ayuda de alojamiento).
+• Si el estudiante tiene una nota media igual o superior a 5,0, la renta familiar es inferior
+a 15.000 € y tiene 3 o más hermanos, se le asignará la "Beca de Familia Numerosa"
+(exención total de tasas).
+• Si el estudiante posee un grado de discapacidad acreditado igual o superior al 33% y
+mantiene una nota media mayor o igual a 5,0, se le concederá la "Beca de Inclusión"
+(exención total más dotación de apoyo tecnológico). Se supone que no puede haber
+ambigüedades en el tipo de beca que se le puede ofrecer a un determinado estudiante.
+Si las encontrara, escriba las suposiciones y excepciones que considere más adecuadas
